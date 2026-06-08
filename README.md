@@ -36,7 +36,7 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented required features:
 
-<img src='http://i.imgur.com/link/to/your/gif/file.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+<img src='https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3o0YmEyenNzYzgyNm8weGJmYTJwcm1vY290Z240c3hpbmR3dmdodSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Vrlf8zBuXS0dhuNDcu/giphy.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with Kap  
